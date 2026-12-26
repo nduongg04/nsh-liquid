@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "packages": [
+    {
+      "name": "nsh-liquid",
+      "version": "0.1.0",
+      "path": "..",
+      "exports": {
+        "nsh-liquid": "src/index.ts"
+      }
+    }
+  ]
+}

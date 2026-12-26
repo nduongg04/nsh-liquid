@@ -1,0 +1,9 @@
+{
+  "name": "Liquid Gallery",
+  "id": "com.example.liquidgallery",
+  "version": "0.1.0",
+  "build": 1,
+  "nsh": ">=0.11",
+  "window": { "title": "Liquid Gallery", "defaultSize": { "width": 900, "height": 760 } },
+  "dependencies": { "nsh-liquid": { "path": ".." } }
+}
